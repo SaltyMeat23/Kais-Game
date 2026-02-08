@@ -1,0 +1,8 @@
+# Godot cache
+.godot/
+
+# Godot executables
+*.exe
+
+# Import files
+*.import
